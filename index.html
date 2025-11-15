@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дизайн Карточек | Портфолио Дизайнера</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <nav class="navigation">
+                <div class="logo">
+                    <h2>ДизайнКарточек</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+                <div class="burger">
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главная секция -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Создаю Уникальные Дизайны Карточек</h1>
+                <p class="hero-description">Профессиональный подход к каждому проекту. Помогаю брендам выделиться среди конкурентов.</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">Смотреть работы</a>
+                    <a href="#contact" class="btn btn-secondary">Связаться</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О дизайнере -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Обо мне</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Привет! Меня зовут Александра, и я начинающий дизайнер карточек с страстью к созданию красивых и эффективных визуальных решений.</p>
+                    <p>Я специализируюсь на создании дизайнов для:</p>
+                    <ul>
+                        <li>Брендированных карточек товаров</li>
+                        <li>Визитных карточек</li>
+                        <li>Подарочных сертификатов</li>
+                        <li>Меню ресторанов</li>
+                        <li>Информационных карточек</li>
+                    </ul>
+                    <p>Мой подход основан на глубоком понимании целевой аудитории и задач бренда.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/designer.png" alt="Дизайнер карточек">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Портфолио</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="images/Aromat.png" alt="Дизайн карточки кофейни">
+                    <div class="portfolio-overlay">
+                        <h3>Брендированная карточка</h3>
+                        <p>Для кофейни "Аромат"</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="images/Menu.png" alt="Дизайн меню ресторана">
+                    <div class="portfolio-overlay">
+                        <h3>Меню ресторана</h3>
+                        <p>"Вкусное место"</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="images/Relax.png" alt="Дизайн спа-салона">
+                    <div class="portfolio-overlay">
+                        <h3>Подарочный сертификат</h3>
+                        <p>Спа-салон "Релакс"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Дизайн визиток</h3>
+                    <p class="price">от 1500 ₽</p>
+                    <ul>
+                        <li>Разработка концепции</li>
+                        <li>2 варианта дизайна</li>
+                        <li>До 3 правок</li>
+                        <li>Готовые файлы для печати</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-small">Заказать</a>
+                </div>
+                <div class="service-card">
+                    <h3>Дизайн меню</h3>
+                    <p class="price">от 3000 ₽</p>
+                    <ul>
+                        <li>Анализ целевой аудитории</li>
+                        <li>3 варианта дизайна</li>
+                        <li>До 5 правок</li>
+                        <li>Форматы PDF, JPG, PNG</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-small">Заказать</a>
+                </div>
+                <div class="service-card">
+                    <h3>Полный пакет</h3>
+                    <p class="price">от 5000 ₽</p>
+                    <ul>
+                        <li>Визитки, меню, буклеты</li>
+                        <li>Единый фирменный стиль</li>
+                        <li>Неограниченные правки</li>
+                        <li>Все необходимые форматы</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-small">Заказать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Свяжитесь со мной <span class="additional-info">(эта страница за доп плату)</span></h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Контактная информация</h3>
+                    <p><i class="icon-phone"></i> +7 (999) 123-45-67</p>
+                    <p><i class="icon-email"></i> designer@cards.ru</p>
+                    <p><i class="icon-location"></i> Москва, Россия</p>
+                    <div class="social-links">
+                        <a href="#"><i class="icon-instagram"></i></a>
+                        <a href="#"><i class="icon-behance"></i></a>
+                        <a href="#"><i class="icon-vk"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Ваш email" required>
+                    <textarea placeholder="Расскажите о вашем проекте" required></textarea>
+                    <button type="submit" class="btn btn-primary">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 Дизайн Карточек. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

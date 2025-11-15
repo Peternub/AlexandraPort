@@ -1,0 +1,21 @@
+{
+  "name": "design-cards-portfolio",
+  "version": "1.0.0",
+  "description": "Портфолио дизайнера карточек",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "design",
+    "portfolio",
+    "cards",
+    "designer"
+  ],
+  "author": "Дизайнер карточек",
+  "license": "MIT",
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}
